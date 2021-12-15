@@ -8,6 +8,8 @@ import Tools from "./pages/Tools";
 import Feedback from "./pages/Feedback";
 import FoodItem from "./components/FoodItem";
 import Error from "./pages/Error";
+import Footer from "./components/Footer";
+import Privacy from "./pages/Privacy";
 
 function App() {
   return (
@@ -35,11 +37,14 @@ function App() {
         <Route path="/feedback">
           <Feedback />
         </Route>
-        <Route path="/nutrients/:id" children={<FoodItem />}></Route>
-        <Route path="*">
-          <Error />
+        <Route path="/nutrients/:id" children={<FoodItem />}>
+          <FoodItem />
+        </Route>
+        <Route path="/privacypolicy">
+          <Privacy />
         </Route>
       </Switch>
+      <Footer />
     </Router>
   );
 }
