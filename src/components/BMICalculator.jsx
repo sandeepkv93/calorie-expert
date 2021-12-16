@@ -33,21 +33,22 @@ function BMICalculator() {
       <div className="tool-tab-content">
         <p>
           This calculator provides you with your BMI(Body Mass Index), which is
-          a measure of body weight based on your height and weight
+          a measure of body weight based on your height & weight
         </p>
       </div>
       <div className="tool-sub-container">
-        <form className="tool-form" onSubmit={calculateBMI}>
+        <form className="tool-form-new" onSubmit={calculateBMI}>
           <div className="user-input-entry-div">
             <label className="user-input-label">Height (cm)</label>
             <input
               className="user-input"
               id="Height "
               type="number"
-              placeholder="cm"
+              placeholder="height in cm"
               min="100"
               max="300"
               value={height}
+              required
               onChange={(e) => setHeight(e.target.value)}
             />
           </div>
@@ -57,15 +58,16 @@ function BMICalculator() {
               className="user-input"
               id="Weight"
               type="number"
-              placeholder="kg"
+              placeholder="weight in kg"
               min="1"
               max="300"
               value={weight}
+              required
               onChange={(e) => setWeight(e.target.value)}
             />
           </div>
           <div className="calculation-div">
-            <button className="tool-btn" type="submit">
+            <button className="tool-btn" type="submit" aria-label="calculate">
               Calculate BMI
             </button>
           </div>
@@ -93,7 +95,7 @@ function BMICalculator() {
         </div>
       </div>
       <div className="tool-tab-content">
-        <p>
+        <p className="BMI-bottom-contenet">
           Studies have shown that a BMI of 25 or more is associated with an
           increased health risk
         </p>

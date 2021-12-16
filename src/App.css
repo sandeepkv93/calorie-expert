@@ -41,6 +41,8 @@ h6, .section-title {
   height:2rem;
 }
 .title-text{
+  font-size: 1.5rem;
+  font-weight: bold;
   margin-top: 0.5rem;
   margin-left: 0;
   color: #476a2e;
@@ -209,6 +211,12 @@ text-decoration: none;
 background: #476a2e;      
 color: #fff;
 }
+.btn:hover{
+  border: 0.1rem solid blue ;
+}
+ .btn-new:hover{
+  border: 0.1rem solid blue ;
+}
 
 .btn-new :hover {
   background: #476a2e;
@@ -243,14 +251,14 @@ color: #fff;
   margin-bottom: 1rem;
 }
 .sub-title{
-  color: darkcyan;
+  color: darkblue;
   text-align: center;
   margin: 0.5rem;
 }
 
 .food-sub-container{
   margin: 1rem;
-  background: black;
+  background: linear-gradient(45deg, rgb(119, 216, 223), transparent);
   border-radius: 0.5rem;
 }
 .food-sub-container li{
@@ -263,7 +271,8 @@ color: #fff;
   font-weight: 350;
 }
 .food-nutrition-span-qty{
-  color:white;
+  color:black;
+  padding: 0;
 }
 @media screen and (min-width: 576px) {
   .food-img-details-container{
@@ -325,7 +334,12 @@ color: #fff;
   background-color: #f1f5f8;
   border:none;
   color:black;
+  font-weight: bold;
+  font-size: 2.5rem;
+  color:#476a2e;
+
 }
+
 @media screen and (min-width: 576px) {
   .carousel {
     display: grid;
@@ -432,13 +446,13 @@ color: #fff;
 }
 
 @media only screen and (min-width: 500px) {
+  .main-div{
+    margin-bottom: 4rem;
+  }
   .container-div {
-    /* width: 800px;
-    height: 500px; */
     margin: 3rem auto 0;
   }
   .tool-tabs-container{
-    height:70vh;
     width:65%;
     background: rgb(198, 238, 179);
   }
@@ -474,13 +488,20 @@ color: #fff;
   padding: 0.5rem;
   background-color: #f1f5f8;
 }
-p, span{
+
+
+p, .privacy-list{
   font-weight: 350;
   margin:1rem;
   letter-spacing: 1.2px;
-  line-width:1.2px;
 }
-.tool-form{
+
+ span{
+  font-weight: 350;
+  margin:0.25rem;
+  letter-spacing: 1.2px;
+}
+.tool-form, .tool-form-new{
   display: block;
   margin:auto;
   background-color: #f1f5f8;
@@ -508,8 +529,11 @@ margin-bottom: 0.5rem;
   margin-left: 1rem;
 }
 
-.user-input{
+.user-input, .user-input-selection{
   width:auto;
+  padding:0.5rem;
+  border-radius: 0.25rem;
+  font-size: 1rem;
 }
 
 .tool-btn{
@@ -531,13 +555,14 @@ margin-bottom: 0.5rem;
  
 }
 .result-div{
-  background:rgb(147, 236, 236);
+  background-color: rgb(180, 221, 243);
   animation: createBox .25s;
   width: auto; height: auto;
   font:1.2;
   font-weight: bold;
-  padding:0.25rem;
+  padding:0.2rem;
 }
+
 @keyframes createBox {
   from {
     transform: scale(0);
@@ -550,21 +575,43 @@ margin-bottom: 0.5rem;
   .bmi-status-div{
     display: flex;
     flex-direction: column;
-    margin-right:10%;
-    margin-left: 20%;
   }
-  .tool-form{
+  .tool-form, .tool-form-new{
+    width:auto;
     margin-right: 1;
     padding:1rem;
     background-color: rgb(221, 234, 243);
+  }
+  .tool-form-new{
+    width:40%;
+  }
+  .user-input-selection{
+    margin-top: 1.7rem;
+    padding:0.5rem;
   }
   .user-input{
     width:auto;
     padding:0.5rem;
     background-color: white;
+    margin-bottom: 0.5rem;
   }
   .tool-btn{
-    margin-left:20%;
+    margin-left:25%;
+  }
+  .tool-btn:hover{
+    background-color: #476a2e;
+    color:white;
+  }
+  .age-activity-div{
+    display: flex;
+    flex-direction: row;
+  }
+  .hgt-wht-div{
+    display: flex;
+    flex-direction: row;
+  }
+  .BMI-bottom-contenet{
+    margin-bottom: 4rem;
   }
 }
 
@@ -815,13 +862,14 @@ label{
 .footer-navbar{
   bottom: 0;
   width: 100%;
-  height: 1.5rem; 
-  margin-top: 1rem;
+  height: 3.5rem; 
+  margin-top:3vh;
   background-color: #476a2e;
   text-align: center;
 }
 .footer-nav-center a{
   text-decoration: none;
+  margin-top:2rem;
   color: #f1f5f8;
   font:1.5rem;
   font-weight: 400;
@@ -852,4 +900,9 @@ label{
 .skip-link:focus{
   top:0;
   outline: 3px solid green;
+}
+
+/*--------- Privacy Policy ------------*/
+.privacy-list{
+
 }
